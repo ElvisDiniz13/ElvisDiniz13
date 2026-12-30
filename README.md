@@ -1,7 +1,7 @@
 ### Olá! Eu sou o Elvis Diniz 🤘
 ## Especialista em IA com Claude | Automação e Sistemas Embarcados 🤖
 
-Uso o Claude para resolver problemas reais de engenharia: acelerar o desenvolvimento, automatizar tarefas e produzir documentação técnica. Na HYDAC, onde sou Analista de Automação, sou a referência em IA e dou aulas semanais sobre o tema, que aumentaram muito a produtividade e a proatividade dos desenvolvedores do P&D.
+Uso o Claude para resolver problemas reais de engenharia: acelerar o desenvolvimento, automatizar tarefas e produzir documentação técnica. Na HYDAC, onde sou Analista de Automação, sou a referência em IA e dou aulas semanais sobre o tema para os desenvolvedores do P&D.
 
 Minha base é a indústria: programação de CLP (IEC 61131-3/CoDeSys), IHM, redes CAN/J1939, desenvolvimento ISOBUS (ISO 11783) para máquinas agrícolas e quase 7 anos criando projetos de IoT com ESP32, Raspberry Pi e MQTT.
 
@@ -9,7 +9,12 @@ Minha base é a indústria: programação de CLP (IEC 61131-3/CoDeSys), IHM, red
 - 🛠️ Projeto atual do curso: [accounting-agent](https://github.com/fehleme97/accounting-agent), um agente contábil em Python com Claude e LangChain, em parceria com o [Felipe Leme](https://github.com/fehleme97)
 - 🎓 MBA em Engenharia de Software pela USP/Esalq e formação em Análise e Desenvolvimento de Sistemas
 
-### O que já construí com o Claude 🚀
+### Projetos abertos, feitos com o Claude 🚀
+
+- **[Controle facial](https://github.com/ElvisDiniz13/controle-facial)**: controla o mouse do Windows com a cabeça ou o olhar e clica com piscadas, usando só a webcam. Feito para acessibilidade
+- **[Raio-X de bolso](https://elvisdiniz13.github.io/raio-x-de-bolso/)** ([código](https://github.com/ElvisDiniz13/raio-x-de-bolso)): brincadeira em realidade aumentada que encaixa ossos de radiografias reais sobre a imagem da câmera
+
+### O que mais já construí com o Claude 🛠️
 
 - **Simuladores de rede CAN** com interface gráfica
 - **Conversor de telas** de versões antigas do CoDeSys para as novas
@@ -17,8 +22,6 @@ Minha base é a indústria: programação de CLP (IEC 61131-3/CoDeSys), IHM, red
 - **Central de suporte técnico** apoiada em uma base de conhecimento no Confluence
 - **Seletor de hardware**: a pessoa informa as entradas e saídas do projeto e vê quais controladores atendem
 - **Visualizações 3D interativas** de equipamentos, para explicar como funcionam por dentro
-- **[Controle facial](https://github.com/ElvisDiniz13/controle-facial)**: controla o mouse do Windows com a cabeça ou o olhar e clica com piscadas, usando só a webcam. Feito para acessibilidade
-- **[Raio-X de bolso](https://elvisdiniz13.github.io/raio-x-de-bolso/)** ([código](https://github.com/ElvisDiniz13/raio-x-de-bolso)): brincadeira em realidade aumentada que encaixa ossos de radiografias reais sobre a imagem da câmera
 
 ### Tecnologias que uso no dia a dia 👨‍💻
 
@@ -35,12 +38,6 @@ Minha base é a indústria: programação de CLP (IEC 61131-3/CoDeSys), IHM, red
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white)
 
-### Em estudo 📚
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-
-### Minhas redes 💻
+### Contato 💻
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elvis-diniz/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/elvisdiniz13/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/elvis.diniz.5)
