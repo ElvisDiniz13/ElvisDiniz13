@@ -17,6 +17,7 @@ Minha base é a indústria: programação de CLP (IEC 61131-3/CoDeSys), IHM, red
 - **Central de suporte técnico** apoiada em uma base de conhecimento no Confluence
 - **Seletor de hardware**: a pessoa informa as entradas e saídas do projeto e vê quais controladores atendem
 - **Visualizações 3D interativas** de equipamentos, para explicar como funcionam por dentro
+- **[Controle facial](https://github.com/ElvisDiniz13/controle-facial)**: controla o mouse do Windows com a cabeça ou o olhar e clica com piscadas, usando só a webcam. Feito para acessibilidade
 - **[Raio-X de bolso](https://elvisdiniz13.github.io/raio-x-de-bolso/)** ([código](https://github.com/ElvisDiniz13/raio-x-de-bolso)): brincadeira em realidade aumentada que encaixa ossos de radiografias reais sobre a imagem da câmera
 
 ### Tecnologias que uso no dia a dia 👨‍💻
