@@ -1,7 +1,7 @@
 ### Olá! Eu sou o Elvis Diniz 🤘
 ## Especialista em IA com Claude | Automação e Sistemas Embarcados 🤖
 
-Uso o Claude para resolver problemas reais de engenharia: acelerar o desenvolvimento, automatizar tarefas e produzir documentação técnica. Na HYDAC, onde sou Analista de Automação, sou a referência em IA e dou aulas semanais sobre o tema para os desenvolvedores do P&D.
+Uso o Claude para resolver problemas reais de engenharia: acelerar o desenvolvimento, automatizar tarefas e produzir documentação técnica. Na HYDAC, onde sou Analista de Automação, sou a referência em IA. Dei um ciclo de seis aulas sobre agentes de IA e, hoje, todo o meu setor, com cerca de 25 pessoas, usa o Claude. Em dezembro de 2026, apresentei no workshop interno de Eletrônica o que a equipe já construiu com ele.
 
 Minha base é a indústria: programação de CLP (IEC 61131-3/CoDeSys), IHM, redes CAN/J1939, desenvolvimento ISOBUS (ISO 11783) para máquinas agrícolas e quase 7 anos criando projetos de IoT com ESP32, Raspberry Pi e MQTT.
 
